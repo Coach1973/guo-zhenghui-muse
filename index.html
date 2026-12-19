@@ -81,7 +81,7 @@ p{margin:0}
 .marquee .track{display:flex;gap:56px;width:max-content;animation:slide 30s linear infinite;font-size:22px;font-weight:700;letter-spacing:.14em;color:#f2d98c;white-space:nowrap}
 @keyframes slide{to{transform:translateX(-50%)}}
 .numbers{padding:76px 0}
-.num-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.num-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .num{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:34px 26px;text-align:center;box-shadow:0 16px 38px rgba(28,36,48,.07);transition:.3s}
 .num:hover{transform:translateY(-6px);border-color:var(--gold)}
 .num .big{white-space:nowrap;font-size:clamp(40px,4.4vw,58px);font-weight:900;color:var(--navy2);line-height:1.15;font-variant-numeric:tabular-nums}
@@ -114,13 +114,15 @@ p{margin:0}
 .wide-photo img{width:100%;aspect-ratio:21/9;object-fit:cover}
 .wide-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:56px 36px 26px;background:linear-gradient(transparent,rgba(43,15,10,.88));color:#fff;font-size:23px;font-weight:700}
 figure{margin:0}
-.empire{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:52px}
+.empire{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:52px}
 .co{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:34px 32px;box-shadow:0 18px 40px rgba(28,36,48,.08);transition:.3s}
 .co:hover{transform:translateY(-6px);border-color:var(--gold)}
 .co .logo{height:96px;display:flex;align-items:center;margin-bottom:18px}
 .co .logo img{height:96px;width:auto;border-radius:14px}
 .co .badge{width:76px;height:76px;border-radius:20px;background:linear-gradient(140deg,var(--navy2),var(--navy3));color:var(--gold2);display:grid;place-items:center;font-size:34px;font-weight:900;font-family:"Noto Serif TC",serif}
 .co .badge.tea{background:linear-gradient(140deg,var(--tea),var(--tea2));color:#ffe9d9}
+.co .badge.egg{background:linear-gradient(140deg,#2e7d4f,#57a773);color:#fff7e0}
+.co .meta a{color:var(--amber);text-decoration:none}
 .co p{color:var(--muted);font-size:21px;margin-top:12px}
 .co .meta{margin-top:18px;font-size:20px;font-weight:700;color:var(--amber)}
 .bni-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center;margin-top:8px}
@@ -137,7 +139,7 @@ figure{margin:0}
 .chips span{background:#fff;color:var(--navy2);border-radius:999px;padding:8px 24px;font-size:21px;font-weight:700}
 .quote{margin-top:34px;background:rgba(242,183,5,.1);border:1px solid rgba(242,183,5,.45);border-radius:var(--radius);padding:30px 36px;font-size:25px;font-weight:700;color:#ffe9a8}
 .quote small{display:block;margin-top:10px;font-size:20px;color:#c9d4e8;font-weight:500}
-.links{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:52px}
+.links{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:52px}
 .link-card{background:rgba(255,255,255,.06);border:1px solid rgba(242,183,5,.4);border-radius:22px;padding:30px;text-decoration:none;transition:.3s;display:block}
 .link-card:hover{background:rgba(242,183,5,.14);transform:translateY(-5px)}
 .link-card .ic{font-size:38px;line-height:1}
@@ -190,7 +192,7 @@ footer a:hover{color:var(--gold2)}
       <p class="slogan">左手拿電鑽，右手顧品牌<br><b>商業電工 × 布萊恩紅茶合夥人</b></p>
       <p class="sub">白天是商業電工，進廠房修水電、做裝潢水電工程；同時是布萊恩顧問有限公司代表人，也是台灣知名品牌「布萊恩紅茶」的顧問兼合夥人。手藝與品牌，一個人扛兩邊。</p>
       <div class="hats">
-        <span>⚡ 商業電工</span><span>🏢 布萊恩顧問代表人</span><span>🍵 布萊恩紅茶顧問・合夥人</span>
+        <span>⚡ 商業電工</span><span>🏢 布萊恩顧問代表人</span><span>🍵 布萊恩紅茶顧問・合夥人</span><span>🥚 錦達畜牧場</span>
       </div>
       <div class="cta">
         <a class="btn gold" href="https://bni.com.tw/zh-TW/memberdetails?encryptedMemberId=9rRVYTNOouciLI9c%2FUo2oQ%3D%3D&amp;name=%E9%83%AD+%E6%94%BF%E8%BC%9D" target="_blank" rel="noopener">BNI 會員資料</a>
@@ -214,6 +216,8 @@ footer a:hover{color:var(--gold2)}
       <div class="num rv"><div class="big"><span data-count="2003" data-plain="1">2003</span></div><div class="lab"><span class="nowrap">年設立</span>鑫展機電行<br>機電本業起點</div></div>
       <div class="num rv"><div class="big"><span data-count="20">20</span><em>+</em></div><div class="lab">家布萊恩紅茶分店<br>全台展店、遠赴美國</div></div>
       <div class="num rv"><div class="big"><span data-count="2017" data-plain="1">2017</span></div><div class="lab"><span class="nowrap">年接任</span>布萊恩顧問<br>有限公司代表人</div></div>
+      <div class="num rv"><div class="big"><span class="nowrap">95,008</span></div><div class="lab">錦達畜牧場<span class="nowrap">飼養規模</span><br>柳營蛋雞・公開溯源</div></div>
+      <div class="num rv"><div class="big"><span class="nowrap">100%</span></div><div class="lab">真鑽分會<span class="nowrap">第五屆</span>續約率<br>他擔任<span class="nowrap">副主席</span>的那一屆</div></div>
     </div>
   </div>
 </section>
@@ -280,8 +284,8 @@ footer a:hover{color:var(--gold2)}
 <section id="empire" data-dot="事業版圖">
   <div class="wrap">
     <p class="kicker rv">事業版圖</p>
-    <h2 class="rv">台南仁德大利路，<span class="nowrap">一個地址三門事業</span></h2>
-    <p class="lead rv">機電、顧問、紅茶品牌——看似跨界，其實同一條線：懂現場、懂產品、懂<span class="nowrap">怎麼把事情做好</span>。</p>
+    <h2 class="rv">從仁德大利路，<span class="nowrap">到柳營八翁里</span></h2>
+    <p class="lead rv">機電、顧問、紅茶品牌，再加上柳營的蛋雞畜牧場——看似跨界，其實同一條線：懂現場、懂產品、懂<span class="nowrap">怎麼把事情做好</span>。</p>
     <div class="empire">
       <article class="co rv">
         <div class="logo"><div class="badge">鑫</div></div>
@@ -300,6 +304,13 @@ footer a:hover{color:var(--gold2)}
         <h3>布萊恩顧問有限公司</h3>
         <p>BRIAN Management Consulting Co., Ltd.，代表人郭政輝，<span class="nowrap">2017 年</span>接任。營業項目涵蓋<span class="nowrap">管理顧問</span>、廣告設計、產業育成、製茶與<span class="nowrap">茶葉批發</span>、國際貿易。</p>
         <p class="meta">台南市仁德區大利路 7 號 2 樓</p>
+      </article>
+      <article class="co rv">
+        <div class="logo"><div class="badge egg">錦</div></div>
+        <h3>錦達畜牧場</h3>
+        <p><span class="nowrap">2023 年</span>成立的蛋雞畜牧場，位在台南市柳營區八翁里，主要生產雞蛋，並有公開溯源。採<span class="nowrap">密閉水簾</span>／<span class="nowrap">負壓式雞舍</span>，溯源資料記載<span class="nowrap">飼養規模</span>約 <span class="nowrap">95,008</span>，以<span class="nowrap">素食配方</span>餵養，標榜不餵食<span class="nowrap">抗生素</span>與<span class="nowrap">動物性蛋白</span>。</p>
+        <p>雞蛋溯源編號：<span class="nowrap">5180022224</span>（登記號碼 <span class="nowrap">123920</span>）</p>
+        <p class="meta">736 台南市柳營區八翁里酪農街 139 號<br>電話 <a href="tel:+88666220698"><span class="nowrap">06-622-0698</span></a></p>
       </article>
     </div>
   </div>
@@ -322,6 +333,7 @@ footer a:hover{color:var(--gold2)}
           <div class="arrow">➜</div>
           <div class="to"><div class="n">58</div><div class="t">人・衝破白金分會</div></div>
         </div>
+        <p class="lead rv">真鑽分會<span class="nowrap">第五屆</span>，他擔任<span class="nowrap">副主席</span>，那一屆的<span class="nowrap">續約率</span>是 <span class="nowrap" style="color:#ffe9a8;font-weight:900">100%</span>——會員全數留下來，繼續一起做生意。</p>
         <p class="rv" style="font-size:22px;color:#ffe9a8;font-weight:700">他的理想引薦對象：</p>
         <div class="chips rv"><span>設計師</span><span>電機技師</span><span>建築師</span></div>
         <div class="quote rv">他最喜歡的 BNI 故事，叫做「照妖鏡」。
@@ -343,6 +355,7 @@ footer a:hover{color:var(--gold2)}
       <a class="link-card rv" href="tel:+886908331758"><div class="ic">📞</div><h3>商洽窗口</h3><p><span class="nowrap">0908-331-758</span>（布萊恩紅茶加盟商洽）</p></a>
       <a class="link-card rv" href="https://www.brianblacktea.com.tw/" target="_blank" rel="noopener"><div class="ic">🍵</div><h3>布萊恩紅茶官網</h3><p>brianblacktea.com.tw</p></a>
       <a class="link-card rv" href="https://bni.com.tw/zh-TW/memberdetails?encryptedMemberId=9rRVYTNOouciLI9c%2FUo2oQ%3D%3D&amp;name=%E9%83%AD+%E6%94%BF%E8%BC%9D" target="_blank" rel="noopener"><div class="ic">🤝</div><h3>BNI 會員資料</h3><p>真鑽分會・<span class="nowrap">商業電工</span></p></a>
+      <a class="link-card rv" href="tel:+88666220698"><div class="ic">🥚</div><h3>錦達畜牧場</h3><p><span class="nowrap">06-622-0698</span>（台南柳營・蛋雞雞蛋）</p></a>
     </div>
     <p class="addr rv" style="color:#ffd9a8">📍 台南市仁德區大利路 7 號（布萊恩顧問有限公司 2 樓）</p>
   </div>
@@ -359,7 +372,7 @@ footer a:hover{color:var(--gold2)}
 (function(){
   "use strict";
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var words = ["左手拿電鑽・右手顧品牌","商業電工","布萊恩顧問有限公司","布萊恩紅茶顧問・合夥人","BNI 真鑽分會","31 人衝到 58 人","台南仁德大利路","正興街發跡的紅茶"];
+  var words = ["左手拿電鑽・右手顧品牌","商業電工","布萊恩顧問有限公司","布萊恩紅茶顧問・合夥人","BNI 真鑽分會","31 人衝到 58 人","台南仁德大利路","正興街發跡的紅茶","柳營錦達畜牧場","真鑽第五屆副主席"];
   var track = document.getElementById("mtrack");
   var seq = words.map(function(w){return "<span>"+w+"　⚡</span>";}).join("");
   track.innerHTML = seq + seq;
